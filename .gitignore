@@ -1,0 +1,21 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.idea/
+.vscode/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies, build output, and caches
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+.venv/
+venv/
